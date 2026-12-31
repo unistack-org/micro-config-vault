@@ -3,7 +3,7 @@ module go.unistack.org/micro-config-vault/v5
 go 1.26.0
 
 require (
-	dario.cat/mergo v1.0.2
+	dario.cat/mergo v1.1.0
 	github.com/hashicorp/vault/api v1.23.0
 	go.unistack.org/micro/v5 v5.0.4
 )
